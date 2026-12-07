@@ -1,0 +1,10 @@
+# Core dependencies pinned for Python 3.8 + Streamlit 1.40.1 compatibility
+streamlit==1.40.1
+pandas==2.0.3
+
+# Optional features (OCR, PDF extraction and voice input) are imported safely
+# by the app and can be installed separately when the package index provides them:
+# Pillow==10.4.0
+# pypdf==5.0.1
+# pytesseract==0.3.13
+# SpeechRecognition==3.10.4
